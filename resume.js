@@ -4,7 +4,9 @@ let title = "Student";
 let education = "Oral Roberts University";
 let experience = "OSSAA Referee, Groundskeeper, and Busboy";
 let skills = ["athletics", "Math", "Video Games"];
-
+function showFunFact() {
+  alert("Fun Fact: I love playing sports!");
+}
 // Connect Variables to the HTML (ligaments)
 document.getElementById("my-name").textContent = myName;
 document.getElementById("title").textContent = title;
